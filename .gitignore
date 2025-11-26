@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Coverage reports
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Test databases
+test_financas.db
+
+# Temporary files
+debug_decoded_content.txt
+extract_code.py
